@@ -1,0 +1,5 @@
+C:\Users\Lee\source\repos\HostsEditor\bin\Release\net11.0-windows\publish\HostsEditor.exe
+C:\Users\Lee\source\repos\HostsEditor\bin\Release\net11.0-windows\publish\HostsEditor.dll
+C:\Users\Lee\source\repos\HostsEditor\bin\Release\net11.0-windows\publish\HostsEditor.deps.json
+C:\Users\Lee\source\repos\HostsEditor\bin\Release\net11.0-windows\publish\HostsEditor.runtimeconfig.json
+C:\Users\Lee\source\repos\HostsEditor\bin\Release\net11.0-windows\publish\HostsEditor.pdb
